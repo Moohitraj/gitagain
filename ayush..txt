@@ -1,0 +1,3 @@
+name=ayush ranjan
+age =20
+email= ayus@gamil.com
